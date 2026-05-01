@@ -9,5 +9,5 @@ podman run -it \
     -v "$HOME/.config/gcloud:/home/node/.config/gcloud:ro" \
     -v "$(pwd):/workspace" \
     -v $HOME/.claude/projects:/home/node/.claude/projects \
-    ghcr.io/<MY_GITHUB_USERNAME>/claude-code \
+    ghcr.io/paulrobinson/claude-code:latest \
     claude --dangerously-skip-permissions
